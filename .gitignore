@@ -1,0 +1,22 @@
+# Archivos de proyecto/IDE
+*.iml
+.idea/
+.DS_Store
+
+# Gradle / builds
+.gradle/
+**/build/
+externalNativeBuild/
+.cxx/
+
+# Config local
+local.properties
+
+# Capturas y otros
+captures/
+
+# Salidas que NO van al repo
+*.apk
+*.aab
+*.keystore
+*.jks

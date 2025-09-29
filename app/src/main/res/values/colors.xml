@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="brawl_bg_dark">#0F1226</color>
+    <color name="brawl_bg_dark2">#191C36</color>
+    <color name="brawl_card">#1E2147</color>
+    <color name="brawl_purple">#6B2BFF</color>
+    <color name="brawl_purple_dark">#5320CC</color>
+    <color name="brawl_blue">#2B6FFF</color>
+    <color name="brawl_yellow">#FFD34D</color>
+    <color name="brawl_off_white">#F5F6FF</color>
+</resources>

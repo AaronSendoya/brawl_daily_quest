@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_brawl_screen"
+    tools:context=".MainActivity">
+
+    <ScrollView
+        android:layout_width="405dp"
+        android:layout_height="730dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- ===== Sección 1: Misión (Thread + Handler) ===== -->
+            <LinearLayout
+                android:id="@+id/sectionQuest"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="14dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_brawl">
+
+                <TextView
+                    android:id="@+id/tvTitleQuest"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Misión rápida (Thread + Handler)"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:textColor="@color/brawl_off_white"
+                    android:layout_marginBottom="10dp" />
+
+                <ProgressBar
+                    android:id="@+id/progressQuest"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="18dp"
+                    android:layout_marginBottom="8dp"
+                    android:max="100"
+                    android:progress="0"
+                    android:progressTint="@color/brawl_yellow"
+                    android:progressBackgroundTint="@color/brawl_card" />
+
+                <TextView
+                    android:id="@+id/tvQuestProgress"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Misión: 0%"
+                    android:textColor="@color/brawl_off_white"
+                    android:layout_marginBottom="10dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/btnStartQuestThread"
+                        android:layout_width="0dp"
+                        android:layout_height="48dp"
+                        android:layout_weight="1"
+                        android:text="Iniciar"
+                        android:textAllCaps="false"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/btn_brawl" />
+
+                    <Button
+                        android:id="@+id/btnStopQuestThread"
+                        android:layout_width="0dp"
+                        android:layout_height="48dp"
+                        android:layout_weight="1"
+                        android:layout_marginStart="8dp"
+                        android:text="Pausar"
+                        android:textAllCaps="false"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/btn_brawl_secondary" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- ===== Sección 2: Recompensas (Executor + Futures) ===== -->
+            <LinearLayout
+                android:id="@+id/sectionParallel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="14dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_brawl">
+
+                <TextView
+                    android:id="@+id/tvTitleParallel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Recompensas paralelas (Executor + Futures)"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:textColor="@color/brawl_off_white"
+                    android:layout_marginBottom="10dp" />
+
+                <Button
+                    android:id="@+id/btnParallelCompute"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Calcular 3 tareas en paralelo"
+                    android:textAllCaps="false"
+                    android:textColor="@android:color/white"
+                    android:background="@drawable/btn_brawl" />
+
+                <TextView
+                    android:id="@+id/tvParallelResult"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="⭐ Recompensas: —"
+                    android:textColor="@color/brawl_off_white"
+                    android:layout_marginTop="10dp" />
+            </LinearLayout>
+
+            <!-- ===== Sección 3: Eventos (Broadcast dinámico) ===== -->
+            <LinearLayout
+                android:id="@+id/sectionBroadcast"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="14dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_brawl">
+
+                <TextView
+                    android:id="@+id/tvTitleBroadcast"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Eventos del sistema (Broadcast dinámico)"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:textColor="@color/brawl_off_white"
+                    android:layout_marginBottom="10dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/btnRegisterReceiver"
+                        android:layout_width="0dp"
+                        android:layout_height="48dp"
+                        android:layout_weight="1"
+                        android:text="Registrar"
+                        android:textAllCaps="false"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/btn_brawl" />
+
+                    <Button
+                        android:id="@+id/btnUnregisterReceiver"
+                        android:layout_width="0dp"
+                        android:layout_height="48dp"
+                        android:layout_weight="1"
+                        android:layout_marginStart="8dp"
+                        android:text="Desregistrar"
+                        android:textAllCaps="false"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/btn_brawl_secondary" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnSendDemoBroadcast"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="10dp"
+                    android:text="Emitir evento de demo"
+                    android:textAllCaps="false"
+                    android:textColor="@android:color/white"
+                    android:background="@drawable/btn_brawl" />
+
+                <TextView
+                    android:id="@+id/tvEventsLog"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Log de eventos aparecerá aquí"
+                    android:textColor="@color/brawl_off_white"
+                    android:layout_marginTop="10dp" />
+            </LinearLayout>
+
+            <!-- ===== Sección 4: JobScheduler (ejecutar ahora) ===== -->
+            <LinearLayout
+                android:id="@+id/sectionJob"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="14dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_brawl">
+
+                <TextView
+                    android:id="@+id/tvTitleJob"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="JobScheduler (ejecutar ahora)"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:textColor="@color/brawl_off_white"
+                    android:layout_marginBottom="10dp" />
+
+                <Button
+                    android:id="@+id/btnRunJob"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Run Job Now"
+                    android:textAllCaps="false"
+                    android:textColor="@android:color/white"
+                    android:background="@drawable/btn_brawl" />
+
+                <TextView
+                    android:id="@+id/tvJobStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Job: —"
+                    android:textColor="@color/brawl_off_white"
+                    android:layout_marginTop="10dp" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
